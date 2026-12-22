@@ -51,6 +51,9 @@ input,select{font-family:inherit}
 .navBtn .tag{margin-left:auto;font-size:9px;padding:2px 6px;border-radius:20px;background:var(--pink);color:#fff;letter-spacing:.08em}
 .playBig{padding:16px 20px;font-size:clamp(15px,1.8vw,21px);background:linear-gradient(90deg,#ffb703,#ff5400);color:#1a0c00;border:none;box-shadow:0 10px 34px rgba(255,120,0,.35)}
 .playBig:hover{filter:brightness(1.1);transform:translateX(6px) scale(1.01)}
+.dlBig{background:linear-gradient(90deg,rgba(9,54,70,.95),rgba(8,22,44,.8));border-color:rgba(76,201,240,.5);box-shadow:0 8px 26px rgba(76,201,240,.16)}
+.dlBig:hover{border-color:var(--cyan);background:linear-gradient(90deg,rgba(12,80,100,.98),rgba(12,32,60,.85))}
+.dlBig .tag{background:var(--cyan);color:#04121c}
 .playerCard{display:flex;align-items:center;gap:12px;padding:10px 14px;border-radius:14px;background:rgba(8,14,28,.8);border:1px solid var(--line);width:fit-content;max-width:92vw}
 .avatar{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:22px;background:linear-gradient(135deg,var(--violet),var(--cyan));box-shadow:0 0 18px rgba(76,201,240,.35)}
 .playerCard .pname{font-weight:800;font-size:13px}
@@ -395,6 +398,7 @@ body.touch #mobileControls{display:block}
       </div>
       <div class="menuSide">
         <button class="navBtn playBig" data-nav="play"><span class="ico">▶</span> PLAY NOW</button>
+        <button class="navBtn dlBig" id="btnDownloadMenu"><span class="ico">⬇</span> DOWNLOAD GAME <span class="tag">PC &amp; HP</span></button>
         <button class="navBtn" data-nav="locker"><span class="ico">👕</span> LOCKER <span class="tag">3D</span></button>
         <button class="navBtn" data-nav="shop"><span class="ico">🛒</span> SHOP</button>
         <button class="navBtn" data-nav="rank"><span class="ico">🏆</span> RANK</button>
@@ -681,15 +685,18 @@ body.touch #mobileControls{display:block}
     <div class="dlCard glass">
       <button class="dlClose" id="dlClose">✕</button>
       <div class="dlTitle">DOWNLOAD / INSTALL</div>
-      <a class="dlOpt" href="https://github.com/tinzxahay-star/battleground-legends/releases/latest/download/battleground-legends-windows.zip">
+      <a class="dlOpt" href="https://github.com/tinzxahay-star/battleground-legends/releases/latest/download/battleground-legends-windows.zip" target="_blank" rel="noopener">
         <span class="dlIco">🪟</span><span><b>Windows (PC)</b><small>ZIP · ekstrak lalu klik "Play Battleground Legends.bat"</small></span>
       </a>
-      <a class="dlOpt" href="https://github.com/tinzxahay-star/battleground-legends/releases/latest/download/battleground-legends.html">
+      <a class="dlOpt" href="https://github.com/tinzxahay-star/battleground-legends/releases/latest/download/battleground-legends.html" target="_blank" rel="noopener">
         <span class="dlIco">📄</span><span><b>File Game Tunggal</b><small>HTML · buka di browser HP atau PC</small></span>
       </a>
       <button class="dlOpt" id="dlInstall">
         <span class="dlIco">📲</span><span><b>Install sebagai App</b><small>HP / desktop Chrome / Edge · tampil di home screen</small></span>
       </button>
+      <a class="dlOpt" href="https://github.com/tinzxahay-star/battleground-legends/releases" target="_blank" rel="noopener">
+        <span class="dlIco">🐙</span><span><b>GitHub Releases</b><small>Semua file download di github.com/tinzxahay-star</small></span>
+      </a>
       <div class="dlNote">Butuh internet saat pertama dibuka (Three.js dari CDN). Setelah di-install, game bisa dibuka offline dari cache.</div>
     </div>
   </div>
@@ -6384,6 +6391,7 @@ function initDownloadUI() {
   const open = () => { Audio.uiClick(); sheet.classList.remove('hidden'); };
   const close = () => sheet.classList.add('hidden');
   $('#btnDownload')?.addEventListener('click', open);
+  $('#btnDownloadMenu')?.addEventListener('click', open);
   $('#dlClose')?.addEventListener('click', close);
   sheet?.addEventListener('click', e => { if (e.target === sheet) close(); });
   $('#dlInstall')?.addEventListener('click', async () => {
