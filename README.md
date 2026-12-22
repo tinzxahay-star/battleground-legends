@@ -9,12 +9,24 @@ Game battle royale / arena shooter 3D yang seluruhnya ada dalam satu file: **`ga
 - Progress tersimpan otomatis di `localStorage` (`bgl_save_v2`)
 - Kontrol keyboard + mouse, dan tombol sentuh untuk mobile
 
+## Download & Install
+
+| Platform | Cara |
+|---|---|
+| **Windows (PC)** | [Download ZIP](https://github.com/tinzxahay-star/battleground-legends/releases/latest/download/battleground-legends-windows.zip) → ekstrak → klik dua kali `Play Battleground Legends.bat` |
+| **HP / Desktop (app)** | Buka https://tinzxahay-star.github.io/battleground-legends/ → tombol **⬇** di menu → *Install sebagai App* (PWA, tampil di home screen) |
+| **File tunggal** | [Download battleground-legends.html](https://github.com/tinzxahay-star/battleground-legends/releases/latest/download/battleground-legends.html) → buka di browser HP atau PC |
+
+Semua paket download ada di halaman [Releases](https://github.com/tinzxahay-star/battleground-legends/releases).
+
 ## Menjalankan
 
 1. Buka `game.html` di browser (Chrome/Edge/Firefox).
 2. Butuh koneksi internet saat pertama dibuka, karena Three.js di-load dari CDN (jsDelivr, fallback ke unpkg).
 
 Tidak perlu install, server, atau build. Game juga jalan lewat `file://`.
+
+Versi online yang sudah di-deploy: https://tinzxahay-star.github.io/battleground-legends/ (bisa di-install sebagai PWA di HP maupun desktop Chrome/Edge).
 
 ## Kontrol (PC)
 
@@ -62,6 +74,12 @@ Di mobile tersedia joystick, tombol tembak, lompat, reload, grenade, dan tombol 
 ```
 game.html        # SELURUH game: HTML, CSS, dan JS (Three.js scene, AI bot,
                  #   fisika, zona, kendaraan, menu, HUD, audio, save system)
+index.html       # salinan game.html untuk deploy (GitHub Pages)
+manifest.json    # PWA manifest (nama, ikon, standalone) agar bisa di-install
+sw.js            # service worker: cache game + Three.js CDN untuk offline
+icon-192.png     # ikon PWA 192px
+icon-512.png     # ikon PWA 512px
+icon-maskable-512.png # ikon PWA maskable (Android adaptive)
 cdp-test.mjs     # smoke test BR: pesawat, terjun/parasut, inventory, map, pause
 cdp-test2.mjs    # menu & locker, training, TDM, zombie, end screen
 cdp-test3.mjs    # settings, shop, friends/clan, event, custom room TDM
