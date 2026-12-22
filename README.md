@@ -11,13 +11,16 @@ Game battle royale / arena shooter 3D yang seluruhnya ada dalam satu file: **`ga
 
 ## Download & Install
 
+Semua download lewat GitHub: **[github.com/tinzxahay-star/battleground-legends](https://github.com/tinzxahay-star/battleground-legends)**
+
 | Platform | Cara |
 |---|---|
 | **Windows (PC)** | [Download ZIP](https://github.com/tinzxahay-star/battleground-legends/releases/latest/download/battleground-legends-windows.zip) → ekstrak → klik dua kali `Play Battleground Legends.bat` |
 | **HP / Desktop (app)** | Buka https://tinzxahay-star.github.io/battleground-legends/ → tombol **⬇** di menu → *Install sebagai App* (PWA, tampil di home screen) |
 | **File tunggal** | [Download battleground-legends.html](https://github.com/tinzxahay-star/battleground-legends/releases/latest/download/battleground-legends.html) → buka di browser HP atau PC |
+| **Semua file (repo)** | [Download ZIP repo](https://github.com/tinzxahay-star/battleground-legends/archive/refs/heads/main.zip) |
 
-Semua paket download ada di halaman [Releases](https://github.com/tinzxahay-star/battleground-legends/releases).
+Semua paket download ada di halaman [Releases](https://github.com/tinzxahay-star/battleground-legends/releases). File game juga tersedia langsung di repo: [`battleground-legends.html`](https://github.com/tinzxahay-star/battleground-legends/blob/main/battleground-legends.html) (klik tombol download / Raw).
 
 ## Menjalankan
 
