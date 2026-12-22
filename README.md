@@ -16,7 +16,7 @@ Semua download lewat GitHub: **[github.com/tinzxahay-star/battleground-legends](
 | Platform | Cara |
 |---|---|
 | **Windows (PC)** | [Download ZIP](https://github.com/tinzxahay-star/battleground-legends/releases/latest/download/battleground-legends-windows.zip) → ekstrak → klik dua kali `Play Battleground Legends.bat` |
-| **HP / Desktop (app)** | Buka https://tinzxahay-star.github.io/battleground-legends/ → tombol **⬇** di menu → *Install sebagai App* (PWA, tampil di home screen) |
+| **HP / Desktop (app)** | Buka https://tinzxahay-star.github.io/battleground-legends/ → tombol **⬇** / **DOWNLOAD GAME** di beranda → *Install sebagai App* (PWA, tampil di home screen) |
 | **File tunggal** | [Download battleground-legends.html](https://github.com/tinzxahay-star/battleground-legends/releases/latest/download/battleground-legends.html) → buka di browser HP atau PC |
 | **Semua file (repo)** | [Download ZIP repo](https://github.com/tinzxahay-star/battleground-legends/archive/refs/heads/main.zip) |
 
