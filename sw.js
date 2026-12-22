@@ -1,6 +1,6 @@
 /* Battleground Legends - service worker (PWA)
    Cache-first untuk file game, runtime cache untuk Three.js dari CDN. */
-const CACHE = 'bgl-cache-v1';
+const CACHE = 'bgl-cache-v2';
 const CORE = [
   './',
   './index.html',
